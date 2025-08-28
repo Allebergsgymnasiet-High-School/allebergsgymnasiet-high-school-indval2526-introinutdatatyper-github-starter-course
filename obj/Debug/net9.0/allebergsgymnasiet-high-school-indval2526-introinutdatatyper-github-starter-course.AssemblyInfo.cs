@@ -14,7 +14,7 @@ using System.Reflection;
     "e"))]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+626a07635a6481373869fc08ed56a2ced0aa38a5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+91e1273f9f18adcc80f3dda71816290ea42a0b61")]
 [assembly: System.Reflection.AssemblyProductAttribute(("allebergsgymnasiet-high-school-indval2526-introinutdatatyper-github-starter-cours" +
     "e"))]
 [assembly: System.Reflection.AssemblyTitleAttribute(("allebergsgymnasiet-high-school-indval2526-introinutdatatyper-github-starter-cours" +
